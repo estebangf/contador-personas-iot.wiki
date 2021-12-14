@@ -1,4 +1,7 @@
 Hola!! 
+COMO CONECTAR ESP32
+file:///D:/Descargas%20Chrome/esp32.jpg
+file:///D:/Descargas%20Chrome/sensor.jpg
 
 Pasos:
 1. Clona el repositorio en donde desees o hacer un fetch total y en lo posible forzado.
