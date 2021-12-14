@@ -1,6 +1,9 @@
 Hola!! 
-COMO CONECTAR ESP32
+
+**COMO CONECTAR ESP32**
+
 file:///D:/Descargas%20Chrome/esp32.jpg
+
 file:///D:/Descargas%20Chrome/sensor.jpg
 
 Pasos:
