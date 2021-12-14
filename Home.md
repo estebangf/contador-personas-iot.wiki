@@ -9,18 +9,31 @@ https://drive.google.com/file/d/17BGSBVIzkmssaAzZ3qZYw_J1ImD-_PvE/view?usp=shari
 https://drive.google.com/file/d/177VgW0a0qaHwH_22VhjxBvMyDQ1--b5C/view?usp=sharing
 
 ****DATOS DE ACCESO****
+
 **Usuario**: iotserver
+
 **Contraseña**: IOTserver123!
+
 _**ip**_: 138.219.235.16
+
 _**ssh:**_ 6543
+
 _**node-red:**_ 6432
+
 _**MQTT:**_ 6321
+
 _**graphana**_: 6321
 
+
 Datos de Acceso a Graphana
+
+
 _Para configurar_
+
 **Usuario**: admin
+
 **Contraseña**: Sucu123!
+
 
 
 
