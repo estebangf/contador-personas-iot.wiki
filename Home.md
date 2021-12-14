@@ -2,11 +2,11 @@ Hola!!
 
 ****COMO CONECTAR ESP32****
 
-file:///D:/Descargas%20Chrome/esp32.jpg
-
 https://drive.google.com/file/d/17BGSBVIzkmssaAzZ3qZYw_J1ImD-_PvE/view?usp=sharing
 
 https://drive.google.com/file/d/177VgW0a0qaHwH_22VhjxBvMyDQ1--b5C/view?usp=sharing
+
+
 
 ****DATOS DE ACCESO****
 
@@ -28,17 +28,17 @@ https://drive.google.com/file/d/177VgW0a0qaHwH_22VhjxBvMyDQ1--b5C/view?usp=shari
 Datos de Acceso a Graphana
 
 
-_Para configurar_
+**_Para configurar_**
 
-**Usuario**: admin
+****Usuario****: admin
 
-**Contraseña**: Sucu123!
+****Contraseña****: Sucu123!
 
-_Para Visualizar_
+**_Para Visualizar_**
 
-**Usuario**: public
+****Usuario****: public
 
-**Contraseña**: public
+****Contraseña****: public
 
 
 
